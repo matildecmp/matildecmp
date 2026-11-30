@@ -1,6 +1,6 @@
-* 📚 MA Student in Digital Humanities @ University of Pisa
+* 📚 MSc Student in Digital Humanities @ University of Pisa
 * 🧳​​ Erasmus Student @ University of Groningen '26
-* 🔎 VR/XR and 3D Graphics applied to Cultural Heritage <br/>
+* 🔎 VR/XR and 3D Graphics applied to Cultural Heritage | Machine & Deep Learning <br/>
 
 
 <!---
